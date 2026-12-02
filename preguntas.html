@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preguntas frecuentes · ShortSolo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f2f3ef; --panel: #ffffff; --ink: #17191c; --graphite: #5d636b; --rule: #d9dcd4; --signal: #f2a20c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #15171a; --panel: #1c1f23; --ink: #eceee9; --graphite: #a3a9b1; --rule: #2e3237; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 "Schibsted Grotesk", system-ui, sans-serif; }
+  a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--rule); }
+  a:hover { text-decoration-color: var(--signal); }
+  .site-header { border-bottom: 1px solid var(--rule); background: var(--paper); position: sticky; top: 0; z-index: 10; }
+  .site-header nav { max-width: 880px; margin: 0 auto; padding: 14px 16px; display: flex; align-items: center; gap: 22px; }
+  .site-brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; text-decoration: none; margin-right: auto; }
+  .site-mark { width: 28px; height: 28px; flex: none; display: block; border-radius: 7px; }
+  .hero { padding: 8px 0 8px; }
+  .hero .lead { font-size: 1.15rem; color: var(--graphite); margin: 0 0 20px; }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 8px; }
+  .button-alt { border: 1px solid var(--rule); text-decoration: none; font-weight: 650; padding: 8px 16px; border-radius: 7px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 18px 0; }
+  .card { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 1rem; }
+  .card p { margin: 0; color: var(--graphite); font-size: .95rem; }
+  .steps { counter-reset: step; list-style: none; padding: 0; }
+  .steps li { counter-increment: step; position: relative; padding: 0 0 14px 44px; }
+  .steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: #2dd4bf; color: #042f2e; font-weight: 800; display: grid; place-items: center; }
+  details { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+  summary { font-weight: 650; cursor: pointer; }
+  details p { margin: 10px 0 0; }
+  .site-links { display: flex; gap: 18px; font-weight: 500; }
+  .site-links a { text-decoration: none; color: var(--graphite); }
+  .site-links a:hover, .site-links a[aria-current="page"] { color: var(--ink); }
+  .site-links a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--signal); }
+  .site-cta { background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 650; padding: 8px 16px; border-radius: 7px; }
+  .site-cta:hover { opacity: .9; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 2.1rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.08; margin: 0 0 10px; }
+  h2 { font-size: 1.15rem; font-weight: 700; margin-top: 32px; letter-spacing: -0.01em; }
+  p, li { color: var(--ink); } small { color: var(--graphite); }
+  code { font-size: .9em; background: var(--panel); border: 1px solid var(--rule); border-radius: 4px; padding: 1px 4px; }
+  .site-footer { border-top: 1px solid var(--rule); color: var(--graphite); font-size: 14px; }
+  .site-footer div { max-width: 880px; margin: 0 auto; padding: 20px 16px; display: flex; gap: 18px; flex-wrap: wrap; }
+  .site-footer .yt-api { padding-top: 0; align-items: flex-start; gap: 10px; flex-wrap: nowrap; font-size: 13px; line-height: 1.45; }
+  .site-footer .yt-mark { flex: none; margin-top: 1px; }
+  @media (max-width: 640px) { .site-header nav { flex-wrap: wrap; gap: 10px 16px; } .site-links { order: 3; width: 100%; gap: 14px; flex-wrap: wrap; font-size: 15px; } h1 { font-size: 1.7rem; } }
+</style>
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://shortsolo.com/preguntas.html">
+</head>
+<body>
+<header class="site-header">
+  <nav aria-label="Principal">
+    <a class="site-brand" href="/"><img class="site-mark" src="/favicon.svg" alt="" width="28" height="28">ShortSolo</a>
+    <div class="site-links"><a href="/">Inicio</a><a href="/funciones.html">Cómo funciona</a><a href="/redes.html">Redes</a><a href="/preguntas.html" aria-current="page">Preguntas</a></div>
+    <a class="site-cta" href="https://app.shortsolo.com">Entrar</a>
+  </nav>
+</header>
+<main>
+  <h1>Preguntas frecuentes</h1>
+  <details open><summary>¿Quién puede usar ShortSolo?</summary><p>Está en beta privada para creadores y canales de clips. Si querés probarlo, escribinos a <a href="mailto:soporte@shortsolo.com">soporte@shortsolo.com</a>.</p></details>
+  <details><summary>¿ShortSolo publica sin mi permiso?</summary><p>No. Cada clip se publica cuando lo aprobás, o cuando lo elige el piloto automático que vos activaste y configuraste, con un tope diario. Lo podés apagar en cualquier momento.</p></details>
+  <details><summary>¿Puede publicar en cuentas de otras personas?</summary><p>No. Cada usuario solo publica en las cuentas que conectó con su propio inicio de sesión y solo ve sus propios datos.</p></details>
+  <details><summary>¿De dónde sale el material de los clips?</summary><p>De tus propias transmisiones o de streams públicos de creadores que te dieron permiso. Cada clip lleva el crédito al creador, y si un creador pide que se baje un clip, se baja. No se usan transmisiones de TV.</p></details>
+  <details><summary>¿Qué datos guarda?</summary><p>Lo mínimo para funcionar: tus datos de inicio de sesión, los permisos de cada red (cifrados) y las estadísticas de tus propias publicaciones. El detalle está en la <a href="/privacidad.html">política de privacidad</a>.</p></details>
+  <details><summary>¿Cómo desconecto una red o borro mis datos?</summary><p>Desde la app, con el botón de desconectar de cada red, que revoca el acceso y borra los datos guardados. También podés revocarlo desde Google, TikTok o Meta, o pedirlo por mail.</p></details>
+
+  <h2>English</h2>
+  <p>ShortSolo is in private beta for creators and clip channels. Nothing is published without the user's approval or their own autopilot settings; users can only publish to accounts they connected; clips come from the user's own streams or creators who gave permission, always credited. Data handling is described in the <a href="/privacidad.html#en">Privacy Policy</a>. Contact: <a href="mailto:soporte@shortsolo.com">soporte@shortsolo.com</a>.</p>
+</main>
+<footer class="site-footer"><div><span>© 2026 ShortSolo</span><a href="/funciones.html">Cómo funciona</a><a href="/redes.html">Redes</a><a href="/preguntas.html">Preguntas</a><a href="/privacidad.html">Privacidad</a><a href="/terminos.html">Términos</a><a href="mailto:soporte@shortsolo.com">soporte@shortsolo.com</a></div><div class="yt-api"><svg class="yt-mark" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><span>ShortSolo usa los Servicios de API de YouTube (YouTube API Services). Al conectar tu canal aceptás los <a href="https://www.youtube.com/t/terms" rel="noopener">Términos del Servicio de YouTube</a>; tus datos se tratan también según la <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidad de Google</a>. Podés revocar el acceso en <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</span></div></footer>
+</body>
+</html>

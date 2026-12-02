@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo funciona · ShortSolo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f2f3ef; --panel: #ffffff; --ink: #17191c; --graphite: #5d636b; --rule: #d9dcd4; --signal: #f2a20c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #15171a; --panel: #1c1f23; --ink: #eceee9; --graphite: #a3a9b1; --rule: #2e3237; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 "Schibsted Grotesk", system-ui, sans-serif; }
+  a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--rule); }
+  a:hover { text-decoration-color: var(--signal); }
+  .site-header { border-bottom: 1px solid var(--rule); background: var(--paper); position: sticky; top: 0; z-index: 10; }
+  .site-header nav { max-width: 880px; margin: 0 auto; padding: 14px 16px; display: flex; align-items: center; gap: 22px; }
+  .site-brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; text-decoration: none; margin-right: auto; }
+  .site-mark { width: 28px; height: 28px; flex: none; display: block; border-radius: 7px; }
+  .hero { padding: 8px 0 8px; }
+  .hero .lead { font-size: 1.15rem; color: var(--graphite); margin: 0 0 20px; }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 8px; }
+  .button-alt { border: 1px solid var(--rule); text-decoration: none; font-weight: 650; padding: 8px 16px; border-radius: 7px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 18px 0; }
+  .card { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 1rem; }
+  .card p { margin: 0; color: var(--graphite); font-size: .95rem; }
+  .steps { counter-reset: step; list-style: none; padding: 0; }
+  .steps li { counter-increment: step; position: relative; padding: 0 0 14px 44px; }
+  .steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: #2dd4bf; color: #042f2e; font-weight: 800; display: grid; place-items: center; }
+  details { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+  summary { font-weight: 650; cursor: pointer; }
+  details p { margin: 10px 0 0; }
+  .site-links { display: flex; gap: 18px; font-weight: 500; }
+  .site-links a { text-decoration: none; color: var(--graphite); }
+  .site-links a:hover, .site-links a[aria-current="page"] { color: var(--ink); }
+  .site-links a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--signal); }
+  .site-cta { background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 650; padding: 8px 16px; border-radius: 7px; }
+  .site-cta:hover { opacity: .9; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 2.1rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.08; margin: 0 0 10px; }
+  h2 { font-size: 1.15rem; font-weight: 700; margin-top: 32px; letter-spacing: -0.01em; }
+  p, li { color: var(--ink); } small { color: var(--graphite); }
+  code { font-size: .9em; background: var(--panel); border: 1px solid var(--rule); border-radius: 4px; padding: 1px 4px; }
+  .site-footer { border-top: 1px solid var(--rule); color: var(--graphite); font-size: 14px; }
+  .site-footer div { max-width: 880px; margin: 0 auto; padding: 20px 16px; display: flex; gap: 18px; flex-wrap: wrap; }
+  .site-footer .yt-api { padding-top: 0; align-items: flex-start; gap: 10px; flex-wrap: nowrap; font-size: 13px; line-height: 1.45; }
+  .site-footer .yt-mark { flex: none; margin-top: 1px; }
+  @media (max-width: 640px) { .site-header nav { flex-wrap: wrap; gap: 10px 16px; } .site-links { order: 3; width: 100%; gap: 14px; flex-wrap: wrap; font-size: 15px; } h1 { font-size: 1.7rem; } }
+</style>
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://shortsolo.com/funciones.html">
+</head>
+<body>
+<header class="site-header">
+  <nav aria-label="Principal">
+    <a class="site-brand" href="/"><img class="site-mark" src="/favicon.svg" alt="" width="28" height="28">ShortSolo</a>
+    <div class="site-links"><a href="/">Inicio</a><a href="/funciones.html" aria-current="page">Cómo funciona</a><a href="/redes.html">Redes</a><a href="/preguntas.html">Preguntas</a></div>
+    <a class="site-cta" href="https://app.shortsolo.com">Entrar</a>
+  </nav>
+</header>
+<main>
+  <h1>Cómo funciona</h1>
+  <p class="lead">De un stream de dos horas a varios shorts listos para publicar, en cinco pasos.</p>
+  <ol class="steps">
+    <li><strong>Conectás tus cuentas.</strong> Entrás con Google y conectás las redes donde querés publicar: tu canal de YouTube, tu TikTok, tu Instagram profesional o tu página de Facebook. Cada conexión usa el inicio de sesión oficial de cada red.</li>
+    <li><strong>Elegís qué streams seguir.</strong> Agregás los canales de Kick o YouTube de los creadores con los que trabajás (con su permiso). ShortSolo detecta cuándo arrancan un vivo y lo graba.</li>
+    <li><strong>La IA marca los mejores momentos.</strong> Mientras se graba, el audio se transcribe y un modelo de IA puntúa cada momento: goles, festejos, reacciones, frases que se repiten. Los mejores aparecen en la app con su nota y su motivo.</li>
+    <li><strong>Se arma el short.</strong> Cada momento se recorta en vertical (9:16), con zoom a la acción, subtítulos animados, un título sugerido y el crédito al creador. Podés cambiar la duración, el título, la descripción y los hashtags.</li>
+    <li><strong>Lo publicás.</strong> Aprobás el clip y elegís las redes. Podés publicar en el momento, ponerlo en la cola para la próxima buena hora, o dejar que el piloto automático publique los mejores con un tope diario.</li>
+  </ol>
+
+  <h2>Funciones</h2>
+  <div class="cards">
+    <div class="card"><h3>Grabación en vivo</h3><p>Varios streams a la vez, con limpieza automática de lo que ya no sirve.</p></div>
+    <div class="card"><h3>Subtítulos</h3><p>Transcripción automática en español con estilos de texto para shorts.</p></div>
+    <div class="card"><h3>Títulos y SEO</h3><p>Títulos, descripciones y hashtags sugeridos para cada red.</p></div>
+    <div class="card"><h3>Piloto automático</h3><p>Publica lo mejor sin intervención, con tope diario y espaciado entre publicaciones.</p></div>
+    <div class="card"><h3>Mejores horas</h3><p>Aprende en qué horarios rinde cada red y programa ahí.</p></div>
+    <div class="card"><h3>Estadísticas</h3><p>Vistas, likes y seguidores por short y por red en un solo tablero.</p></div>
+  </div>
+
+  <h2>English</h2>
+  <p>1) Connect your own accounts with each network's official login. 2) Pick the livestreams to follow (with the creator's permission); ShortSolo records them. 3) AI transcribes the audio and scores each moment. 4) Each highlight becomes a 9:16 clip with subtitles, a suggested title and creator credit, all editable. 5) You approve it and publish now, queue it, or let the optional autopilot post the best ones within a daily limit.</p>
+</main>
+<footer class="site-footer"><div><span>© 2026 ShortSolo</span><a href="/funciones.html">Cómo funciona</a><a href="/redes.html">Redes</a><a href="/preguntas.html">Preguntas</a><a href="/privacidad.html">Privacidad</a><a href="/terminos.html">Términos</a><a href="mailto:soporte@shortsolo.com">soporte@shortsolo.com</a></div><div class="yt-api"><svg class="yt-mark" viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg><span>ShortSolo usa los Servicios de API de YouTube (YouTube API Services). Al conectar tu canal aceptás los <a href="https://www.youtube.com/t/terms" rel="noopener">Términos del Servicio de YouTube</a>; tus datos se tratan también según la <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidad de Google</a>. Podés revocar el acceso en <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</span></div></footer>
+</body>
+</html>
